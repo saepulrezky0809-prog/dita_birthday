@@ -21,11 +21,11 @@ Hari ini, aku cuma mau kamu berhenti sebentar dan mengingat sudah sejauh apa kam
 
 Kurang lebih sudah 5 tahun aku mengenal kamu. Selama itu, aku tahu kamu adalah seseorang yang kuat, baik, dan mandiri. Aku tahu banyak hal tentang kamu, bahkan hal-hal kecil yang mungkin nggak semua orang tahu. Aku juga sadar, ngga banyak orang yang punya kepribadian seperti dirimu.
 
-Kalau boleh jujur, setelah hubungan kita selesai saat itu, tanpa sadar aku menjadikan kamu sebagai type of girl yang aku cari. Tapi, semakin aku mengenal orang lain, semakin aku menyadari satu hal. ternyata aku nggak akan pernah bisa menemukan dirimu dalam versi orang lain.
+Kalau boleh jujur, setelah hubungan kita selesai saat itu, tanpa sadar aku menjadikan kamu sebagai type of girl yang aku cari. Tapi, semakin aku mengenal orang lain, semakin aku menyadari satu hal. ternyata aku ngga akan pernah bisa menemukan dirimu dalam versi orang lain.
 
-Aku mungkin nggak bisa mendeskripsikan dirimu sesempurna yang kamu minta. Aku juga mungkin nggak selalu pandai menyampaikan apa yang sebenarnya ingin aku katakan. Tapi, ada satu hal yang ingin aku sampaikan. you are perfect just the way you are, at least for me.
+Aku mungkin nggak bisa mendeskripsikan dirimu seperti yang kamu minta. Aku juga mungkin ngga selalu pandai menyampaikan apa yang sebenarnya ingin aku sampaikan. Aku cuma mau bilang kalo you are perfect just the way you are, at least for me.
 
-Makasih ya, Dut. Makasih karena sudah selalu menjadi dirimu sendiri. Jangan pernah merasa harus menjadi orang lain hanya untuk terlihat lebih baik di mata siapa pun, karena itu dita yang aku kenal.
+Makasih ya, dut. Makasih karena sudah selalu menjadi dirimu sendiri. Jangan pernah merasa harus menjadi orang lain hanya untuk terlihat lebih baik di mata siapa pun, karena itu dita yang aku kenal.
 
 Once again, happy birthday, Cantik. Stay as wonderful as you are. ♡`;
 
