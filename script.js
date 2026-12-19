@@ -1,5 +1,5 @@
 // ===== UBAH DI SINI =====
-const TANGGAL = ""; // contoh "2027-03-20T00:00:00" (kosong = 5 detik)
+const TANGGAL = "2027-04-18T00:00:00"; // contoh "2027-03-20T00:00:00" (kosong = 5 detik)
 const FOTO = [
   "assets/dita-1.jpg",
   "assets/dita-2.jpg",
