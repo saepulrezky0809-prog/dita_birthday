@@ -1,0 +1,389 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  overflow-x: hidden;
+  color: #553b32;
+  background: radial-gradient(
+      circle at 25% 20%,
+      #fff8ef,
+      #f6e8df 55%,
+      #efd7cc
+    )
+    fixed;
+  font-family: "Playfair Display", Georgia, serif;
+}
+
+#bg {
+  position: fixed;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+#bg i {
+  position: absolute;
+  bottom: -60px;
+  color: #e8a9b5;
+  font-style: normal;
+  animation: up linear infinite;
+}
+
+@keyframes up {
+  to {
+    transform: translateY(-120vh) rotate(30deg);
+  }
+}
+
+section {
+  position: relative;
+  display: none;
+  min-height: 100vh;
+  padding: 48px 20px 80px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  text-align: center;
+}
+
+section.on {
+  display: flex;
+  animation: in 1s;
+}
+
+@keyframes in {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+}
+
+h1,
+h2 {
+  line-height: 1.15;
+  text-shadow: 0 4px 24px #0006;
+  font-style: italic;
+}
+
+h1 {
+  font-size: clamp(2.4rem, 7vw, 4.6rem);
+}
+
+h2 {
+  font-size: clamp(2rem, 5vw, 3.2rem);
+}
+
+h1 small {
+  display: block;
+  font-size: 0.6em;
+  font-weight: 400;
+}
+
+.big {
+  min-height: 1.2em;
+  font-style: normal;
+}
+
+p {
+  position: relative;
+  max-width: 60ch;
+  line-height: 1.8;
+}
+
+button {
+  position: relative;
+  padding: 11px 28px;
+  border: 1px solid #d89aa880;
+  border-radius: 99px;
+  color: inherit;
+  background: #fffaf3a8;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #f2d5d8;
+}
+
+button:focus-visible {
+  outline: 2px solid #a96370;
+  outline-offset: 3px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+#clock {
+  display: flex;
+  gap: 12px;
+}
+
+#clock div {
+  width: 76px;
+  padding: 14px 0;
+  border-radius: 14px;
+  background: #fffaf3b8;
+  font-size: 2rem;
+}
+
+#clock span {
+  display: block;
+  font-size: 0.75rem;
+}
+
+.ice-cream {
+  display: flex;
+  min-height: 210px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 18px 24px;
+}
+
+#scoop-stack {
+  display: flex;
+  min-height: 54px;
+  flex-direction: column-reverse;
+  align-items: center;
+  justify-content: flex-start;
+  margin-bottom: -4px;
+}
+
+.scoop {
+  display: block;
+  width: 52px;
+  height: 48px;
+  margin-bottom: -8px;
+  border: 3px solid #fffaf3;
+  border-radius: 50%;
+  box-shadow: 0 4px 10px #553b3226;
+  animation: scoop-in 0.3s ease-out;
+}
+
+.scoop:nth-child(1) {
+  background: #f3c6a5;
+}
+
+.scoop:nth-child(2) {
+  background: #e8a9b5;
+}
+
+.scoop:nth-child(3) {
+  background: #8d604d;
+}
+
+.cone {
+  display: block;
+  width: 58px;
+  height: 82px;
+  background: repeating-linear-gradient(
+    135deg,
+    #d89c63 0 8px,
+    #efc58d 8px 14px
+  );
+  clip-path: polygon(0 0, 100% 0, 50% 100%);
+  filter: drop-shadow(0 5px 5px #553b3233);
+}
+
+@keyframes bob {
+  50% {
+    transform: translateY(-12px) rotate(4deg);
+  }
+}
+
+@keyframes scoop-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px) scale(0.7);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.card {
+  width: min(680px, 100%);
+  padding: 28px;
+  border: 1px solid #d7b6a966;
+  border-radius: 18px;
+  background: #fffaf3e8;
+  text-align: left;
+  box-shadow: 0 14px 36px #6d47331a;
+}
+
+.center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  text-align: center;
+}
+
+#letter {
+  height: 46vh;
+  overflow-y: auto;
+  line-height: 1.9;
+  white-space: pre-wrap;
+}
+
+figure {
+  padding: 8px 8px 28px;
+  background: #fffaf3;
+  box-shadow: 0 10px 26px #553b3233;
+  transform: rotate(var(--r));
+}
+
+figure img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+
+#grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  width: min(880px, 100%);
+  gap: 18px;
+}
+
+#floats figure {
+  position: absolute;
+  width: clamp(60px, 9vw, 120px);
+  animation: bob 5s ease-in-out infinite;
+}
+
+#celebration {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.party-launcher {
+  position: absolute;
+  bottom: 12%;
+  font-size: clamp(2.5rem, 8vw, 5rem);
+  opacity: 0;
+}
+
+.party-launcher.left {
+  left: 8%;
+  transform: rotate(-35deg);
+}
+
+.party-launcher.right {
+  right: 8%;
+  transform: rotate(35deg) scaleX(-1);
+}
+
+#celebration.show .party-launcher {
+  animation: launcher-pop 1s ease-out both;
+}
+
+.confetti {
+  position: absolute;
+  width: 9px;
+  height: 14px;
+  border-radius: 2px;
+  animation: confetti-burst 1.7s ease-out var(--delay) both;
+}
+
+@keyframes launcher-pop {
+  20% {
+    opacity: 1;
+    transform: translateY(-45px) rotate(-15deg) scale(1.15);
+  }
+
+  100% {
+    opacity: 0;
+    transform: translateY(-85px) rotate(15deg) scale(0.8);
+  }
+}
+
+@keyframes confetti-burst {
+  to {
+    opacity: 0;
+    transform: translate(var(--dx), var(--dy)) rotate(720deg);
+  }
+}
+
+.voice-card {
+  display: flex;
+  width: min(560px, 100%);
+  min-height: 190px;
+  padding: 28px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  border: 1px solid #d7b6a966;
+  border-radius: 22px;
+  background: #fffaf3e8;
+  box-shadow: 0 14px 36px #6d47331a;
+}
+
+.voice-icon {
+  color: #bc7481;
+  font-size: 3rem;
+}
+
+#voice {
+  width: min(420px, 100%);
+  accent-color: #bc7481;
+}
+
+#novoice {
+  color: #805c50;
+  text-align: center;
+}
+
+#music {
+  position: fixed;
+  right: 14px;
+  bottom: 14px;
+  z-index: 2;
+  padding: 7px 16px;
+  font-size: 0.85rem;
+}
+
+#music[aria-pressed="true"] {
+  background: #f2d5d8;
+}
+
+@media (max-width: 600px) {
+  #grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  #floats figure {
+    width: 56px;
+  }
+
+  #clock {
+    gap: 8px;
+  }
+
+  #clock div {
+    width: 64px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation: none !important;
+  }
+
+  #celebration.show .party-launcher {
+    opacity: 1;
+    transform: none;
+  }
+}

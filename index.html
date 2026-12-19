@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f6e8df">
+    <title>Her Special Day — Dita</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div id="bg" aria-hidden="true"></div>
+
+    <main>
+      <section class="on" id="s-count">
+        <h1>Her Special Day <small>is Coming</small></h1>
+        <p>Something lovely is waiting for you</p>
+        <div id="clock" aria-label="Hitung mundur"></div>
+        <button class="next" type="button" hidden>Open the surprise</button>
+      </section>
+
+      <section id="s-game">
+        <h2>Ice Cream for Special Day</h2>
+        <p>Klik scoop tiga kali untuk membuka halaman berikutnya!</p>
+        <div class="ice-cream" role="img" aria-label="Es krim belum diracik">
+          <div id="scoop-stack" aria-hidden="true">
+            <span class="scoop" hidden></span>
+            <span class="scoop" hidden></span>
+            <span class="scoop" hidden></span>
+          </div>
+          <span class="cone"></span>
+        </div>
+        <p id="scoop-status" aria-live="polite">Scoop terkumpul: 0 dari 3</p>
+        <button id="add-scoop" type="button">Tambah scoop 🍨</button>
+      </section>
+
+      <section id="s-hero">
+        <div id="floats"></div>
+        <div id="celebration" aria-hidden="true" hidden>
+          <span class="party-launcher left">🎉</span>
+          <span class="party-launcher right">🎉</span>
+        </div>
+        <p>Happy birthday, Dita Anindya Rifni</p>
+        <h1 class="big">Your <br>Special Day</h1>
+        <p>Hari ini semuanya tentang kamu</p>
+        <button class="next" type="button">Read my letter</button>
+      </section>
+
+      <section id="s-letter">
+        <h2>Happy Birthday</h2>
+        <div class="card">
+          <div id="letter" aria-live="polite"></div>
+        </div>
+        <button class="next" type="button" hidden>Mini Gallery</button>
+      </section>
+
+      <section id="s-memo">
+        <h2>Mini Gallery</h2>
+        <p>mini gallery yang memperlihatkan betapa cantiknya kamu</p>
+        <div id="grid"></div>
+        <button class="next" type="button">Listen to a message</button>
+      </section>
+
+      <section id="s-voice">
+        <h2>A Voice Note For You</h2>
+        <p>Pesan kecil dari si kecil</p>
+        <div class="voice-card">
+          <span class="voice-icon" aria-hidden="true">♫</span>
+          <audio
+            id="voice"
+            src="assets/audio/WhatsApp Audio 2026-12-18 at 23.27.42.ogg"
+            controls
+            preload="metadata"
+            aria-label="Voice note ucapan ulang tahun"
+          ></audio>
+          <p id="novoice" hidden>
+            Rekaman suara tidak dapat diputar di browser ini.
+          </p>
+        </div>
+        <button class="next" type="button">Continue</button>
+      </section>
+
+      <section id="s-wish">
+        <div class="card center">
+          <h2>Birthday Wishes</h2>
+          <p id="wish"></p>
+          <button class="next" type="button">One last thing</button>
+        </div>
+      </section>
+
+      <section id="s-end">
+        <h1 class="big" id="type"></h1>
+        <p>Semoga kamu tahu betapa berharganya kamu.</p>
+        <button id="again" type="button">Ulangi dari awal</button>
+      </section>
+    </main>
+
+    <button
+      id="music"
+      type="button"
+      aria-pressed="false"
+      aria-label="Nyalakan musik"
+    >
+      ♫ Musik
+    </button>
+    <audio
+      id="song"
+      src="assets/music/ssstik.io_1797262884141.mp3"
+      autoplay
+      loop
+      preload="auto"
+    ></audio>
+
+    <script src="script.js"></script>
+  </body>
+</html>
