@@ -1,5 +1,5 @@
 // ===== UBAH DI SINI =====
-const TANGGAL = "2027-04-18T00:00:00"; // contoh "2027-03-20T00:00:00" (kosong = 5 detik)
+const TANGGAL = ""; // contoh "2027-03-20T00:00:00" (kosong = 5 detik)
 const FOTO = [
   "assets/dita-1.jpg",
   "assets/dita-2.jpg",
@@ -15,19 +15,14 @@ const FOTO = [
   "assets/memory-8.png",
 ];
 
-const SURAT = `Happy Birthday, Cantik ♡
+const SURAT = `Happy Birthday, Dita ♡
 
-Hari ini, aku cuma mau kamu berhenti sebentar dan mengingat sudah sejauh apa kamu melangkah selama ini. Mungkin ada banyak hari ketika kamu merasa capek, lelah, atau bahkan ingin menyerah. Tapi, pada akhirnya, kamu selalu memilih untuk tetap berjalan dan melewati semuanya. Dan menurutku, itu adalah salah satu hal hebat dari dirimu.
+hari ini, aku cuma mau kamu berhenti sebentar dan mengingat sudah sejauh apa kamu melangkah selama ini.
 
-Kurang lebih sudah 5 tahun aku mengenal kamu. Selama itu, aku tahu kamu adalah seseorang yang kuat, baik, dan mandiri. Aku tahu banyak hal tentang kamu, bahkan hal-hal kecil yang mungkin nggak semua orang tahu. Aku juga sadar, ngga banyak orang yang punya kepribadian seperti dirimu.
+aku mungkin nggak bisa mendeskripsikan dirimu seperti yang kamu minta. aku cuma mau bilang kalo you are perfect just the way you are, at least for your boyfriend and me.
 
-Kalau boleh jujur, setelah hubungan kita selesai saat itu, tanpa sadar aku menjadikan kamu sebagai type of girl yang aku cari. Tapi, semakin aku mengenal orang lain, semakin aku menyadari satu hal. ternyata aku ngga akan pernah bisa menemukan dirimu dalam versi orang lain.
-
-Aku mungkin nggak bisa mendeskripsikan dirimu seperti yang kamu minta. Aku juga mungkin ngga selalu pandai menyampaikan apa yang sebenarnya ingin aku sampaikan. Aku cuma mau bilang kalo you are perfect just the way you are, at least for me.
-
-Makasih ya, dut. Makasih karena sudah selalu menjadi dirimu sendiri. Jangan pernah merasa harus menjadi orang lain hanya untuk terlihat lebih baik di mata siapa pun, karena itu dita yang aku kenal.
-
-Once again, happy birthday, Cantik. Stay as wonderful as you are. ♡`;
+makasih ya, dut. makasih karena udah selalu menjadi diri kamu sendiri.
+once again, happy birthday, dita anindya rifni. stay as wonderful as you are. ♡`;
 
 const UCAPAN =
   "Semoga diumur kamu yang sekarang bisa jauh lebih baik dari sebelumnya dan " +
