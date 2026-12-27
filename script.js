@@ -1,5 +1,5 @@
 // ===== UBAH DI SINI =====
-const TANGGAL = ""; // contoh "2027-03-20T00:00:00" (kosong = 5 detik)
+const TANGGAL = "2027-04-18T00:00:00"; // contoh "2027-03-20T00:00:00" (kosong = 5 detik)
 const FOTO = [
   "assets/dita-1.jpg",
   "assets/dita-2.jpg",
@@ -15,14 +15,21 @@ const FOTO = [
   "assets/memory-8.png",
 ];
 
-const SURAT = `Happy Birthday, Dita ♡
+const SURAT = `SweetSeventen, dut  ♡
 
-hari ini, aku cuma mau kamu berhenti sebentar dan mengingat sudah sejauh apa kamu melangkah selama ini.
+hari ini, aku cuma mau kamu berhenti sebentar dan mengingat sudah sejauh apa kamu melangkah selama ini. kalo kamu ngerasa cape, kamu cuma perlu inget kalo kamu gak sendiri. masih banyak yang sayang sama kamu dut, termasuk aku.
 
-aku mungkin nggak bisa mendeskripsikan dirimu seperti yang kamu minta. aku cuma mau bilang kalo you are perfect just the way you are, at least for your boyfriend and me.
+semoga panjang umur, sehat selalu, dan bahagia selalu. dan semoga udah gak cengeng ya wkwkwk. nangis itu wajar kok, apalagi disaat kamu ngerasa lelah. tapi nangis trus juga gak baik, karna kamu berhak bahagia dut.
+
+aku gatau setelah kamu buka surat ini di hari ulang tahun kamu nanti, kamu masih sama cowo kamu atau ngga. tapi kalo masih ya aku cuma mau bilang happy trus ya sama cowo kamu yang sekarang, semoga yang kali ini bisa ngertiin kamu sepenuh nya ya.
+
+aku mungkin nggak bisa mendeskripsikan dirimu seperti yang kamu minta. tapi aku cuma mau bilang kalo you are perfect just the way you are, at least for your boyfriend and me.
+
+oiya jangan lupa jaga pola kamu tu. jaga kesehatan juga ya? lagi musim sakit soalnya. yaudah lah ya segini aja, bingung juga mau bilang apa lagi hehe, 
 
 makasih ya, dut. makasih karena udah selalu menjadi diri kamu sendiri.
-once again, happy birthday, dita anindya rifni. stay as wonderful as you are. ♡`;
+
+once again, happy birthday dita anindya rifni♡`;
 
 const UCAPAN =
   "Semoga diumur kamu yang sekarang bisa jauh lebih baik dari sebelumnya dan " +
